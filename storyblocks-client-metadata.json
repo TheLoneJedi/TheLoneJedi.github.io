@@ -1,0 +1,17 @@
+{
+  "client_id": "https://raw.githubusercontent.com/TheLoneJedi/TheLoneJedi.github.io/storyblocks-oauth-client/storyblocks-client-metadata.json",
+  "client_name": "Bruce Hamill Studio Storyblocks Client",
+  "redirect_uris": [
+    "http://127.0.0.1:8765/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid offline_access",
+  "application_type": "native"
+}
